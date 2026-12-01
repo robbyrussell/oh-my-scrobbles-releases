@@ -4,6 +4,16 @@ What changed in each public version of Oh My Scrobbles, newest first. Every vers
 
 <!-- publish.sh adds new versions below this line, newest first. -->
 
+## 0.2.5 (build 20261201.01) · 2026-12-01
+
+### Added
+- Artist pages now show your first scrobble of that artist: the song, and the date and time you played it. If your full history hasn't finished downloading, the line says "Earliest downloaded scrobble" and updates when an older play turns up. Thanks to Last.fm listener aapljack for the idea.
+- Album pages show the first song you scrobbled from that album, and when.
+- Click the song title on either line to play it in Apple Music. If it isn't in your library, choose Find in Apple Music.
+
+### Fixed
+- Friends now shows the artist before the song title in both Listening now and Recently played, the same as the rest of the app.
+
 ## 0.2.4 (build 20261109.01) · 2026-11-12
 
 ### Added
